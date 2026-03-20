@@ -1,16 +1,14 @@
-## Hi there 👋
+# ¡Hola! Soy adiel benjamin kuk huchin 👋
 
-<!--
-**adiel345/adiel345** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👽 Sobre mí
+- 🔭 Actualmente estoy estudiando en el Colegio de Estudios Científicos y Tecnológicos del Estado Campeche  Plantel en la especilidad de Programación.
 
-Here are some ideas to get you started:
+- 🌱 Estoy aprendiendo a programar en el lenguaje de Python y a utilizar la terminal en Linux  Mint.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔨 🎒 Herramientas em mi mochila 
+- **Sistemas:** Linux Mint
+- **Control de versiones:** Git y GitHub
+- **Aprendiendo ahora:** Lógica de programación
+
+---
+*"Mi trabajo en una sola linea: deprimente"*
